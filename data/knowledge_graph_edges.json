@@ -1,0 +1,752 @@
+[
+  {
+    "source": "神经网络与大脑的类比",
+    "target": "神经可塑性",
+    "relation": "类比"
+  },
+  {
+    "source": "神经网络与大脑的类比",
+    "target": "计算神经科学：大脑的数学模型",
+    "relation": "发展为"
+  },
+  {
+    "source": "神经网络与大脑的类比",
+    "target": "具身认知理论",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "强化学习与行为主义心理学",
+    "target": "多巴胺系统与动机",
+    "relation": "类比"
+  },
+  {
+    "source": "强化学习与行为主义心理学",
+    "target": "进化博弈论",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "强化学习与行为主义心理学",
+    "target": "AI对齐问题",
+    "relation": "发展为"
+  },
+  {
+    "source": "强化学习与行为主义心理学",
+    "target": "认知偏误的系统图谱",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "大语言模型的涌现能力",
+    "target": "相变与临界现象",
+    "relation": "类比"
+  },
+  {
+    "source": "大语言模型的涌现能力",
+    "target": "语言相对论：语言塑造思维吗",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "大语言模型的涌现能力",
+    "target": "图灵测试的哲学困境",
+    "relation": "发展为"
+  },
+  {
+    "source": "大语言模型的涌现能力",
+    "target": "语义网络与知识图谱",
+    "relation": "应用"
+  },
+  {
+    "source": "生成对抗网络与创造力",
+    "target": "算法生成艺术",
+    "relation": "应用"
+  },
+  {
+    "source": "生成对抗网络与创造力",
+    "target": "博弈论与策略思维",
+    "relation": "类比"
+  },
+  {
+    "source": "生成对抗网络与创造力",
+    "target": "批判性设计与推测设计",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "AI对齐问题",
+    "target": "正义理论：罗尔斯与无知之幕",
+    "relation": "类比"
+  },
+  {
+    "source": "AI对齐问题",
+    "target": "神经伦理学",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "AI对齐问题",
+    "target": "后人类主义与技术奇点",
+    "relation": "发展为"
+  },
+  {
+    "source": "图灵测试的哲学困境",
+    "target": "意识的神经相关物",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "图灵测试的哲学困境",
+    "target": "哥德尔不完备定理",
+    "relation": "类比"
+  },
+  {
+    "source": "图灵测试的哲学困境",
+    "target": "图灵完备性与计算的极限",
+    "relation": "发展为"
+  },
+  {
+    "source": "扩散模型的数学原理",
+    "target": "热力学第二定律与时间之箭",
+    "relation": "类比"
+  },
+  {
+    "source": "扩散模型的数学原理",
+    "target": "蒙特卡洛方法与随机模拟",
+    "relation": "应用"
+  },
+  {
+    "source": "扩散模型的数学原理",
+    "target": "算法生成艺术",
+    "relation": "应用"
+  },
+  {
+    "source": "混沌理论与蝴蝶效应",
+    "target": "城市作为复杂系统",
+    "relation": "应用"
+  },
+  {
+    "source": "混沌理论与蝴蝶效应",
+    "target": "复杂性经济学",
+    "relation": "启发"
+  },
+  {
+    "source": "混沌理论与蝴蝶效应",
+    "target": "未来学：趋势预测的方法与局限",
+    "relation": "解释"
+  },
+  {
+    "source": "混沌理论与蝴蝶效应",
+    "target": "分形几何与自然形态",
+    "relation": "发展为"
+  },
+  {
+    "source": "拓扑学：橡皮泥的数学",
+    "target": "神经网络与大脑的类比",
+    "relation": "应用"
+  },
+  {
+    "source": "拓扑学：橡皮泥的数学",
+    "target": "CRISPR与基因编辑的伦理",
+    "relation": "应用"
+  },
+  {
+    "source": "拓扑学：橡皮泥的数学",
+    "target": "量子纠缠与非定域性",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "贝叶斯推断：不确定性的语言",
+    "target": "大脑的贝叶斯推断",
+    "relation": "应用"
+  },
+  {
+    "source": "贝叶斯推断：不确定性的语言",
+    "target": "认知偏误的系统图谱",
+    "relation": "解释"
+  },
+  {
+    "source": "贝叶斯推断：不确定性的语言",
+    "target": "统计显著性危机与可重复性",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "贝叶斯推断：不确定性的语言",
+    "target": "实验设计与因果推断",
+    "relation": "发展为"
+  },
+  {
+    "source": "哥德尔不完备定理",
+    "target": "P vs NP问题",
+    "relation": "启发"
+  },
+  {
+    "source": "哥德尔不完备定理",
+    "target": "科学革命的结构",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "哥德尔不完备定理",
+    "target": "图灵完备性与计算的极限",
+    "relation": "启发"
+  },
+  {
+    "source": "信息论：熵与通信",
+    "target": "热力学第二定律与时间之箭",
+    "relation": "类比"
+  },
+  {
+    "source": "信息论：熵与通信",
+    "target": "密码学：数字世界的信任基础",
+    "relation": "应用"
+  },
+  {
+    "source": "信息论：熵与通信",
+    "target": "黑洞信息悖论",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "信息论：熵与通信",
+    "target": "计算神经科学：大脑的数学模型",
+    "relation": "应用"
+  },
+  {
+    "source": "博弈论与策略思维",
+    "target": "进化博弈论",
+    "relation": "应用"
+  },
+  {
+    "source": "博弈论与策略思维",
+    "target": "外部性与公共品的困境",
+    "relation": "解释"
+  },
+  {
+    "source": "博弈论与策略思维",
+    "target": "平台经济与双边市场",
+    "relation": "解释"
+  },
+  {
+    "source": "博弈论与策略思维",
+    "target": "AI对齐问题",
+    "relation": "应用"
+  },
+  {
+    "source": "分形几何与自然形态",
+    "target": "仿生学：向自然借鉴设计",
+    "relation": "启发"
+  },
+  {
+    "source": "分形几何与自然形态",
+    "target": "城市作为复杂系统",
+    "relation": "类比"
+  },
+  {
+    "source": "分形几何与自然形态",
+    "target": "声景学与听觉生态",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "量子计算原理",
+    "target": "量子纠缠与非定域性",
+    "relation": "应用"
+  },
+  {
+    "source": "量子计算原理",
+    "target": "密码学：数字世界的信任基础",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "量子计算原理",
+    "target": "量子生物学",
+    "relation": "类比"
+  },
+  {
+    "source": "P vs NP问题",
+    "target": "密码学：数字世界的信任基础",
+    "relation": "解释"
+  },
+  {
+    "source": "P vs NP问题",
+    "target": "复杂性经济学",
+    "relation": "类比"
+  },
+  {
+    "source": "图神经网络",
+    "target": "语义网络与知识图谱",
+    "relation": "发展为"
+  },
+  {
+    "source": "图神经网络",
+    "target": "城市作为复杂系统",
+    "relation": "应用"
+  },
+  {
+    "source": "图神经网络",
+    "target": "合成生物学：重编程生命",
+    "relation": "应用"
+  },
+  {
+    "source": "操作系统的哲学：抽象与幻象",
+    "target": "具身认知理论",
+    "relation": "类比"
+  },
+  {
+    "source": "操作系统的哲学：抽象与幻象",
+    "target": "分布式系统与CAP定理",
+    "relation": "发展为"
+  },
+  {
+    "source": "分布式系统与CAP定理",
+    "target": "货币的社会建构",
+    "relation": "应用"
+  },
+  {
+    "source": "分布式系统与CAP定理",
+    "target": "正义理论：罗尔斯与无知之幕",
+    "relation": "类比"
+  },
+  {
+    "source": "密码学：数字世界的信任基础",
+    "target": "货币的社会建构",
+    "relation": "应用"
+  },
+  {
+    "source": "密码学：数字世界的信任基础",
+    "target": "监控资本主义",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "具身认知理论",
+    "target": "预测编码理论",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "具身认知理论",
+    "target": "设计思维：以人为中心的问题解决",
+    "relation": "启发"
+  },
+  {
+    "source": "具身认知理论",
+    "target": "神经可塑性",
+    "relation": "解释"
+  },
+  {
+    "source": "工作记忆与认知负荷",
+    "target": "信息架构与认知地图",
+    "relation": "应用"
+  },
+  {
+    "source": "工作记忆与认知负荷",
+    "target": "字体排版的隐形力量",
+    "relation": "解释"
+  },
+  {
+    "source": "工作记忆与认知负荷",
+    "target": "设计思维：以人为中心的问题解决",
+    "relation": "启发"
+  },
+  {
+    "source": "语言相对论：语言塑造思维吗",
+    "target": "认知语言学：概念隐喻理论",
+    "relation": "发展为"
+  },
+  {
+    "source": "语言相对论：语言塑造思维吗",
+    "target": "丝绸之路与文明交融",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "语言相对论：语言塑造思维吗",
+    "target": "色彩的文化政治",
+    "relation": "解释"
+  },
+  {
+    "source": "元认知：思考自己的思考",
+    "target": "积极心理学与心流体验",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "元认知：思考自己的思考",
+    "target": "统计显著性危机与可重复性",
+    "relation": "应用"
+  },
+  {
+    "source": "元认知：思考自己的思考",
+    "target": "科学革命的结构",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "预测编码理论",
+    "target": "大脑的贝叶斯推断",
+    "relation": "发展为"
+  },
+  {
+    "source": "预测编码理论",
+    "target": "意识的神经相关物",
+    "relation": "解释"
+  },
+  {
+    "source": "预测编码理论",
+    "target": "神经美学：大脑的审美体验",
+    "relation": "解释"
+  },
+  {
+    "source": "神经可塑性",
+    "target": "表观遗传学：后天改变先天",
+    "relation": "类比"
+  },
+  {
+    "source": "神经可塑性",
+    "target": "睡眠与记忆巩固",
+    "relation": "解释"
+  },
+  {
+    "source": "神经可塑性",
+    "target": "积极心理学与心流体验",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "默认模式网络与走神",
+    "target": "积极心理学与心流体验",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "默认模式网络与走神",
+    "target": "创伤与记忆的重构",
+    "relation": "解释"
+  },
+  {
+    "source": "默认模式网络与走神",
+    "target": "精神分析与文化批评",
+    "relation": "类比"
+  },
+  {
+    "source": "意识的神经相关物",
+    "target": "图灵测试的哲学困境",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "意识的神经相关物",
+    "target": "量子纠缠与非定域性",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "意识的神经相关物",
+    "target": "神经伦理学",
+    "relation": "发展为"
+  },
+  {
+    "source": "多巴胺系统与动机",
+    "target": "行为经济学：非理性的规律",
+    "relation": "解释"
+  },
+  {
+    "source": "多巴胺系统与动机",
+    "target": "网络社会与信息茧房",
+    "relation": "解释"
+  },
+  {
+    "source": "多巴胺系统与动机",
+    "target": "积极心理学与心流体验",
+    "relation": "解释"
+  },
+  {
+    "source": "睡眠与记忆巩固",
+    "target": "创伤与记忆的重构",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "睡眠与记忆巩固",
+    "target": "计算神经科学：大脑的数学模型",
+    "relation": "应用"
+  },
+  {
+    "source": "CRISPR与基因编辑的伦理",
+    "target": "合成生物学：重编程生命",
+    "relation": "发展为"
+  },
+  {
+    "source": "CRISPR与基因编辑的伦理",
+    "target": "神经伦理学",
+    "relation": "类比"
+  },
+  {
+    "source": "CRISPR与基因编辑的伦理",
+    "target": "风险社会与现代性",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "进化博弈论",
+    "target": "社会身份认同理论",
+    "relation": "解释"
+  },
+  {
+    "source": "进化博弈论",
+    "target": "行为经济学：非理性的规律",
+    "relation": "启发"
+  },
+  {
+    "source": "进化博弈论",
+    "target": "共情的神经基础与道德边界",
+    "relation": "解释"
+  },
+  {
+    "source": "表观遗传学：后天改变先天",
+    "target": "转录组学与单细胞测序",
+    "relation": "发展为"
+  },
+  {
+    "source": "表观遗传学：后天改变先天",
+    "target": "殖民主义的长影",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "微生物组与肠脑轴",
+    "target": "神经可塑性",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "微生物组与肠脑轴",
+    "target": "合成生物学：重编程生命",
+    "relation": "应用"
+  },
+  {
+    "source": "微生物组与肠脑轴",
+    "target": "可持续设计与循环经济",
+    "relation": "启发"
+  },
+  {
+    "source": "合成生物学：重编程生命",
+    "target": "可持续设计与循环经济",
+    "relation": "应用"
+  },
+  {
+    "source": "合成生物学：重编程生命",
+    "target": "后人类主义与技术奇点",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "量子纠缠与非定域性",
+    "target": "黑洞信息悖论",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "量子纠缠与非定域性",
+    "target": "信息论：熵与通信",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "量子纠缠与非定域性",
+    "target": "量子生物学",
+    "relation": "应用"
+  },
+  {
+    "source": "热力学第二定律与时间之箭",
+    "target": "混沌理论与蝴蝶效应",
+    "relation": "解释"
+  },
+  {
+    "source": "热力学第二定律与时间之箭",
+    "target": "合成生物学：重编程生命",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "热力学第二定律与时间之箭",
+    "target": "城市作为复杂系统",
+    "relation": "类比"
+  },
+  {
+    "source": "相变与临界现象",
+    "target": "城市作为复杂系统",
+    "relation": "解释"
+  },
+  {
+    "source": "相变与临界现象",
+    "target": "神经可塑性",
+    "relation": "类比"
+  },
+  {
+    "source": "相变与临界现象",
+    "target": "复杂性经济学",
+    "relation": "启发"
+  },
+  {
+    "source": "弦理论的优雅与困境",
+    "target": "科学革命的结构",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "弦理论的优雅与困境",
+    "target": "统计显著性危机与可重复性",
+    "relation": "类比"
+  },
+  {
+    "source": "弦理论的优雅与困境",
+    "target": "物理直觉与数学形式化",
+    "relation": "解释"
+  },
+  {
+    "source": "暗物质与暗能量",
+    "target": "弦理论的优雅与困境",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "暗物质与暗能量",
+    "target": "未来学：趋势预测的方法与局限",
+    "relation": "类比"
+  },
+  {
+    "source": "印刷术与知识革命",
+    "target": "网络社会与信息茧房",
+    "relation": "类比"
+  },
+  {
+    "source": "印刷术与知识革命",
+    "target": "科学革命的结构",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "印刷术与知识革命",
+    "target": "监控资本主义",
+    "relation": "类比"
+  },
+  {
+    "source": "冷战与科技竞赛",
+    "target": "量子计算原理",
+    "relation": "发展为"
+  },
+  {
+    "source": "冷战与科技竞赛",
+    "target": "密码学：数字世界的信任基础",
+    "relation": "启发"
+  },
+  {
+    "source": "冷战与科技竞赛",
+    "target": "风险社会与现代性",
+    "relation": "解释"
+  },
+  {
+    "source": "丝绸之路与文明交融",
+    "target": "平台经济与双边市场",
+    "relation": "类比"
+  },
+  {
+    "source": "丝绸之路与文明交融",
+    "target": "丝绸之路与文明交融",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "丝绸之路与文明交融",
+    "target": "货币的社会建构",
+    "relation": "解释"
+  },
+  {
+    "source": "殖民主义的长影",
+    "target": "不平等的测量与争议",
+    "relation": "解释"
+  },
+  {
+    "source": "殖民主义的长影",
+    "target": "社会身份认同理论",
+    "relation": "解释"
+  },
+  {
+    "source": "殖民主义的长影",
+    "target": "性别作为社会建构",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "工业革命的多米诺效应",
+    "target": "外部性与公共品的困境",
+    "relation": "解释"
+  },
+  {
+    "source": "工业革命的多米诺效应",
+    "target": "风险社会与现代性",
+    "relation": "发展为"
+  },
+  {
+    "source": "工业革命的多米诺效应",
+    "target": "人类世与地球系统科学",
+    "relation": "发展为"
+  },
+  {
+    "source": "透视法的诞生与空间建构",
+    "target": "信息架构与认知地图",
+    "relation": "类比"
+  },
+  {
+    "source": "透视法的诞生与空间建构",
+    "target": "具身认知理论",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "透视法的诞生与空间建构",
+    "target": "物理直觉与数学形式化",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "包豪斯：艺术与工业的联姻",
+    "target": "设计思维：以人为中心的问题解决",
+    "relation": "启发"
+  },
+  {
+    "source": "包豪斯：艺术与工业的联姻",
+    "target": "可持续设计与循环经济",
+    "relation": "发展为"
+  },
+  {
+    "source": "包豪斯：艺术与工业的联姻",
+    "target": "字体排版的隐形力量",
+    "relation": "发展为"
+  },
+  {
+    "source": "色彩的文化政治",
+    "target": "神经美学：大脑的审美体验",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "色彩的文化政治",
+    "target": "布尔迪厄的场域与资本理论",
+    "relation": "解释"
+  },
+  {
+    "source": "达达主义与反艺术",
+    "target": "批判性设计与推测设计",
+    "relation": "启发"
+  },
+  {
+    "source": "达达主义与反艺术",
+    "target": "精神分析与文化批评",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "达达主义与反艺术",
+    "target": "风险社会与现代性",
+    "relation": "解释"
+  },
+  {
+    "source": "算法生成艺术",
+    "target": "批判性设计与推测设计",
+    "relation": "交叉影响"
+  },
+  {
+    "source": "算法生成艺术",
+    "target": "音乐的数学结构",
+    "relation": "类比"
+  },
+  {
+    "source": "认知偏误的系统图谱",
+    "target": "行为经济学：非理性的规律",
+    "relation": "应用"
+  },
+  {
+    "source": "认知偏误的系统图谱",
+    "target": "网络社会与信息茧房",
+    "relation": "解释"
+  },
+  {
+    "source": "认知偏误的系统图谱",
+    "target": "统计显著性危机与可重复性",
+    "relation": "解释"
+  },
+  {
+    "source": "依恋理论与人际关系模式",
+    "target": "社会身份认同理论",
+    "relation": "交叉影响"
+  }
+]

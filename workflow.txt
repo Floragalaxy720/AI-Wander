@@ -1,0 +1,21 @@
+目录结构
+AI_Wander/
+
+│
+├── app.py
+│
+├── data/
+│   ├── knowledge_nodes.json
+│   ├── knowledge_edges.json
+│   └── clusters.json
+│
+├── core/
+│   ├── graph_builder.py
+│   ├── recommender.py
+│   ├── cluster_search.py
+│   └── prompt_generator.py
+│
+├── assets/
+│   └── logo.png
+│
+└── requirements.txt
