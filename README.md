@@ -45,7 +45,11 @@ OPENAI_API_KEY=your_api_key_here
 
 ## Screenshots
 
-(Add screenshots here)
+<img width="2880" height="1558" alt="f8e5cc09c47b0ae54a099dadb65bf196" src="https://github.com/user-attachments/assets/823be8f2-937d-4057-80db-b32253340ebd" />
+<img width="2880" height="1558" alt="695361c6ef083328034132a47035e137" src="https://github.com/user-attachments/assets/a15e3267-c6ff-40c7-98fc-9505e2db070c" />
+<img width="2880" height="1558" alt="3a2d7db42fedf8475051a8c991e33381" src="https://github.com/user-attachments/assets/956bbe99-9d3d-44ef-bf12-4e3cfc46c2d4" />
+<img width="2880" height="1558" alt="2722704dcc3328a4854dd4e86946e4d8" src="https://github.com/user-attachments/assets/09daeed7-7b45-4d6d-bd28-65a7fc54556e" />
+
 
 ## Future Work
 
